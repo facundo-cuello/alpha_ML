@@ -1,0 +1,24 @@
+# Generated data files (run pipeline to regenerate)
+data/*.parquet
+data/*.json
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Keep folder structure
+!data/.gitkeep
+!outputs/.gitkeep

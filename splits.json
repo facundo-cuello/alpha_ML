@@ -1,0 +1,1360 @@
+[
+  {
+    "split_index": 0,
+    "train_start": "2007-01-31",
+    "train_end": "2009-12-31",
+    "test_month": "2010-01-31",
+    "train_months": 36
+  },
+  {
+    "split_index": 1,
+    "train_start": "2007-01-31",
+    "train_end": "2010-01-31",
+    "test_month": "2010-02-28",
+    "train_months": 37
+  },
+  {
+    "split_index": 2,
+    "train_start": "2007-01-31",
+    "train_end": "2010-02-28",
+    "test_month": "2010-03-31",
+    "train_months": 38
+  },
+  {
+    "split_index": 3,
+    "train_start": "2007-01-31",
+    "train_end": "2010-03-31",
+    "test_month": "2010-04-30",
+    "train_months": 39
+  },
+  {
+    "split_index": 4,
+    "train_start": "2007-01-31",
+    "train_end": "2010-04-30",
+    "test_month": "2010-05-31",
+    "train_months": 40
+  },
+  {
+    "split_index": 5,
+    "train_start": "2007-01-31",
+    "train_end": "2010-05-31",
+    "test_month": "2010-06-30",
+    "train_months": 41
+  },
+  {
+    "split_index": 6,
+    "train_start": "2007-01-31",
+    "train_end": "2010-06-30",
+    "test_month": "2010-07-31",
+    "train_months": 42
+  },
+  {
+    "split_index": 7,
+    "train_start": "2007-01-31",
+    "train_end": "2010-07-31",
+    "test_month": "2010-08-31",
+    "train_months": 43
+  },
+  {
+    "split_index": 8,
+    "train_start": "2007-01-31",
+    "train_end": "2010-08-31",
+    "test_month": "2010-09-30",
+    "train_months": 44
+  },
+  {
+    "split_index": 9,
+    "train_start": "2007-01-31",
+    "train_end": "2010-09-30",
+    "test_month": "2010-10-31",
+    "train_months": 45
+  },
+  {
+    "split_index": 10,
+    "train_start": "2007-01-31",
+    "train_end": "2010-10-31",
+    "test_month": "2010-11-30",
+    "train_months": 46
+  },
+  {
+    "split_index": 11,
+    "train_start": "2007-01-31",
+    "train_end": "2010-11-30",
+    "test_month": "2010-12-31",
+    "train_months": 47
+  },
+  {
+    "split_index": 12,
+    "train_start": "2007-01-31",
+    "train_end": "2010-12-31",
+    "test_month": "2011-01-31",
+    "train_months": 48
+  },
+  {
+    "split_index": 13,
+    "train_start": "2007-01-31",
+    "train_end": "2011-01-31",
+    "test_month": "2011-02-28",
+    "train_months": 49
+  },
+  {
+    "split_index": 14,
+    "train_start": "2007-01-31",
+    "train_end": "2011-02-28",
+    "test_month": "2011-03-31",
+    "train_months": 50
+  },
+  {
+    "split_index": 15,
+    "train_start": "2007-01-31",
+    "train_end": "2011-03-31",
+    "test_month": "2011-04-30",
+    "train_months": 51
+  },
+  {
+    "split_index": 16,
+    "train_start": "2007-01-31",
+    "train_end": "2011-04-30",
+    "test_month": "2011-05-31",
+    "train_months": 52
+  },
+  {
+    "split_index": 17,
+    "train_start": "2007-01-31",
+    "train_end": "2011-05-31",
+    "test_month": "2011-06-30",
+    "train_months": 53
+  },
+  {
+    "split_index": 18,
+    "train_start": "2007-01-31",
+    "train_end": "2011-06-30",
+    "test_month": "2011-07-31",
+    "train_months": 54
+  },
+  {
+    "split_index": 19,
+    "train_start": "2007-01-31",
+    "train_end": "2011-07-31",
+    "test_month": "2011-08-31",
+    "train_months": 55
+  },
+  {
+    "split_index": 20,
+    "train_start": "2007-01-31",
+    "train_end": "2011-08-31",
+    "test_month": "2011-09-30",
+    "train_months": 56
+  },
+  {
+    "split_index": 21,
+    "train_start": "2007-01-31",
+    "train_end": "2011-09-30",
+    "test_month": "2011-10-31",
+    "train_months": 57
+  },
+  {
+    "split_index": 22,
+    "train_start": "2007-01-31",
+    "train_end": "2011-10-31",
+    "test_month": "2011-11-30",
+    "train_months": 58
+  },
+  {
+    "split_index": 23,
+    "train_start": "2007-01-31",
+    "train_end": "2011-11-30",
+    "test_month": "2011-12-31",
+    "train_months": 59
+  },
+  {
+    "split_index": 24,
+    "train_start": "2007-01-31",
+    "train_end": "2011-12-31",
+    "test_month": "2012-01-31",
+    "train_months": 60
+  },
+  {
+    "split_index": 25,
+    "train_start": "2007-01-31",
+    "train_end": "2012-01-31",
+    "test_month": "2012-02-29",
+    "train_months": 61
+  },
+  {
+    "split_index": 26,
+    "train_start": "2007-01-31",
+    "train_end": "2012-02-29",
+    "test_month": "2012-03-31",
+    "train_months": 62
+  },
+  {
+    "split_index": 27,
+    "train_start": "2007-01-31",
+    "train_end": "2012-03-31",
+    "test_month": "2012-04-30",
+    "train_months": 63
+  },
+  {
+    "split_index": 28,
+    "train_start": "2007-01-31",
+    "train_end": "2012-04-30",
+    "test_month": "2012-05-31",
+    "train_months": 64
+  },
+  {
+    "split_index": 29,
+    "train_start": "2007-01-31",
+    "train_end": "2012-05-31",
+    "test_month": "2012-06-30",
+    "train_months": 65
+  },
+  {
+    "split_index": 30,
+    "train_start": "2007-01-31",
+    "train_end": "2012-06-30",
+    "test_month": "2012-07-31",
+    "train_months": 66
+  },
+  {
+    "split_index": 31,
+    "train_start": "2007-01-31",
+    "train_end": "2012-07-31",
+    "test_month": "2012-08-31",
+    "train_months": 67
+  },
+  {
+    "split_index": 32,
+    "train_start": "2007-01-31",
+    "train_end": "2012-08-31",
+    "test_month": "2012-09-30",
+    "train_months": 68
+  },
+  {
+    "split_index": 33,
+    "train_start": "2007-01-31",
+    "train_end": "2012-09-30",
+    "test_month": "2012-10-31",
+    "train_months": 69
+  },
+  {
+    "split_index": 34,
+    "train_start": "2007-01-31",
+    "train_end": "2012-10-31",
+    "test_month": "2012-11-30",
+    "train_months": 70
+  },
+  {
+    "split_index": 35,
+    "train_start": "2007-01-31",
+    "train_end": "2012-11-30",
+    "test_month": "2012-12-31",
+    "train_months": 71
+  },
+  {
+    "split_index": 36,
+    "train_start": "2007-01-31",
+    "train_end": "2012-12-31",
+    "test_month": "2013-01-31",
+    "train_months": 72
+  },
+  {
+    "split_index": 37,
+    "train_start": "2007-01-31",
+    "train_end": "2013-01-31",
+    "test_month": "2013-02-28",
+    "train_months": 73
+  },
+  {
+    "split_index": 38,
+    "train_start": "2007-01-31",
+    "train_end": "2013-02-28",
+    "test_month": "2013-03-31",
+    "train_months": 74
+  },
+  {
+    "split_index": 39,
+    "train_start": "2007-01-31",
+    "train_end": "2013-03-31",
+    "test_month": "2013-04-30",
+    "train_months": 75
+  },
+  {
+    "split_index": 40,
+    "train_start": "2007-01-31",
+    "train_end": "2013-04-30",
+    "test_month": "2013-05-31",
+    "train_months": 76
+  },
+  {
+    "split_index": 41,
+    "train_start": "2007-01-31",
+    "train_end": "2013-05-31",
+    "test_month": "2013-06-30",
+    "train_months": 77
+  },
+  {
+    "split_index": 42,
+    "train_start": "2007-01-31",
+    "train_end": "2013-06-30",
+    "test_month": "2013-07-31",
+    "train_months": 78
+  },
+  {
+    "split_index": 43,
+    "train_start": "2007-01-31",
+    "train_end": "2013-07-31",
+    "test_month": "2013-08-31",
+    "train_months": 79
+  },
+  {
+    "split_index": 44,
+    "train_start": "2007-01-31",
+    "train_end": "2013-08-31",
+    "test_month": "2013-09-30",
+    "train_months": 80
+  },
+  {
+    "split_index": 45,
+    "train_start": "2007-01-31",
+    "train_end": "2013-09-30",
+    "test_month": "2013-10-31",
+    "train_months": 81
+  },
+  {
+    "split_index": 46,
+    "train_start": "2007-01-31",
+    "train_end": "2013-10-31",
+    "test_month": "2013-11-30",
+    "train_months": 82
+  },
+  {
+    "split_index": 47,
+    "train_start": "2007-01-31",
+    "train_end": "2013-11-30",
+    "test_month": "2013-12-31",
+    "train_months": 83
+  },
+  {
+    "split_index": 48,
+    "train_start": "2007-01-31",
+    "train_end": "2013-12-31",
+    "test_month": "2014-01-31",
+    "train_months": 84
+  },
+  {
+    "split_index": 49,
+    "train_start": "2007-01-31",
+    "train_end": "2014-01-31",
+    "test_month": "2014-02-28",
+    "train_months": 85
+  },
+  {
+    "split_index": 50,
+    "train_start": "2007-01-31",
+    "train_end": "2014-02-28",
+    "test_month": "2014-03-31",
+    "train_months": 86
+  },
+  {
+    "split_index": 51,
+    "train_start": "2007-01-31",
+    "train_end": "2014-03-31",
+    "test_month": "2014-04-30",
+    "train_months": 87
+  },
+  {
+    "split_index": 52,
+    "train_start": "2007-01-31",
+    "train_end": "2014-04-30",
+    "test_month": "2014-05-31",
+    "train_months": 88
+  },
+  {
+    "split_index": 53,
+    "train_start": "2007-01-31",
+    "train_end": "2014-05-31",
+    "test_month": "2014-06-30",
+    "train_months": 89
+  },
+  {
+    "split_index": 54,
+    "train_start": "2007-01-31",
+    "train_end": "2014-06-30",
+    "test_month": "2014-07-31",
+    "train_months": 90
+  },
+  {
+    "split_index": 55,
+    "train_start": "2007-01-31",
+    "train_end": "2014-07-31",
+    "test_month": "2014-08-31",
+    "train_months": 91
+  },
+  {
+    "split_index": 56,
+    "train_start": "2007-01-31",
+    "train_end": "2014-08-31",
+    "test_month": "2014-09-30",
+    "train_months": 92
+  },
+  {
+    "split_index": 57,
+    "train_start": "2007-01-31",
+    "train_end": "2014-09-30",
+    "test_month": "2014-10-31",
+    "train_months": 93
+  },
+  {
+    "split_index": 58,
+    "train_start": "2007-01-31",
+    "train_end": "2014-10-31",
+    "test_month": "2014-11-30",
+    "train_months": 94
+  },
+  {
+    "split_index": 59,
+    "train_start": "2007-01-31",
+    "train_end": "2014-11-30",
+    "test_month": "2014-12-31",
+    "train_months": 95
+  },
+  {
+    "split_index": 60,
+    "train_start": "2007-01-31",
+    "train_end": "2014-12-31",
+    "test_month": "2015-01-31",
+    "train_months": 96
+  },
+  {
+    "split_index": 61,
+    "train_start": "2007-01-31",
+    "train_end": "2015-01-31",
+    "test_month": "2015-02-28",
+    "train_months": 97
+  },
+  {
+    "split_index": 62,
+    "train_start": "2007-01-31",
+    "train_end": "2015-02-28",
+    "test_month": "2015-03-31",
+    "train_months": 98
+  },
+  {
+    "split_index": 63,
+    "train_start": "2007-01-31",
+    "train_end": "2015-03-31",
+    "test_month": "2015-04-30",
+    "train_months": 99
+  },
+  {
+    "split_index": 64,
+    "train_start": "2007-01-31",
+    "train_end": "2015-04-30",
+    "test_month": "2015-05-31",
+    "train_months": 100
+  },
+  {
+    "split_index": 65,
+    "train_start": "2007-01-31",
+    "train_end": "2015-05-31",
+    "test_month": "2015-06-30",
+    "train_months": 101
+  },
+  {
+    "split_index": 66,
+    "train_start": "2007-01-31",
+    "train_end": "2015-06-30",
+    "test_month": "2015-07-31",
+    "train_months": 102
+  },
+  {
+    "split_index": 67,
+    "train_start": "2007-01-31",
+    "train_end": "2015-07-31",
+    "test_month": "2015-08-31",
+    "train_months": 103
+  },
+  {
+    "split_index": 68,
+    "train_start": "2007-01-31",
+    "train_end": "2015-08-31",
+    "test_month": "2015-09-30",
+    "train_months": 104
+  },
+  {
+    "split_index": 69,
+    "train_start": "2007-01-31",
+    "train_end": "2015-09-30",
+    "test_month": "2015-10-31",
+    "train_months": 105
+  },
+  {
+    "split_index": 70,
+    "train_start": "2007-01-31",
+    "train_end": "2015-10-31",
+    "test_month": "2015-11-30",
+    "train_months": 106
+  },
+  {
+    "split_index": 71,
+    "train_start": "2007-01-31",
+    "train_end": "2015-11-30",
+    "test_month": "2015-12-31",
+    "train_months": 107
+  },
+  {
+    "split_index": 72,
+    "train_start": "2007-01-31",
+    "train_end": "2015-12-31",
+    "test_month": "2016-01-31",
+    "train_months": 108
+  },
+  {
+    "split_index": 73,
+    "train_start": "2007-01-31",
+    "train_end": "2016-01-31",
+    "test_month": "2016-02-29",
+    "train_months": 109
+  },
+  {
+    "split_index": 74,
+    "train_start": "2007-01-31",
+    "train_end": "2016-02-29",
+    "test_month": "2016-03-31",
+    "train_months": 110
+  },
+  {
+    "split_index": 75,
+    "train_start": "2007-01-31",
+    "train_end": "2016-03-31",
+    "test_month": "2016-04-30",
+    "train_months": 111
+  },
+  {
+    "split_index": 76,
+    "train_start": "2007-01-31",
+    "train_end": "2016-04-30",
+    "test_month": "2016-05-31",
+    "train_months": 112
+  },
+  {
+    "split_index": 77,
+    "train_start": "2007-01-31",
+    "train_end": "2016-05-31",
+    "test_month": "2016-06-30",
+    "train_months": 113
+  },
+  {
+    "split_index": 78,
+    "train_start": "2007-01-31",
+    "train_end": "2016-06-30",
+    "test_month": "2016-07-31",
+    "train_months": 114
+  },
+  {
+    "split_index": 79,
+    "train_start": "2007-01-31",
+    "train_end": "2016-07-31",
+    "test_month": "2016-08-31",
+    "train_months": 115
+  },
+  {
+    "split_index": 80,
+    "train_start": "2007-01-31",
+    "train_end": "2016-08-31",
+    "test_month": "2016-09-30",
+    "train_months": 116
+  },
+  {
+    "split_index": 81,
+    "train_start": "2007-01-31",
+    "train_end": "2016-09-30",
+    "test_month": "2016-10-31",
+    "train_months": 117
+  },
+  {
+    "split_index": 82,
+    "train_start": "2007-01-31",
+    "train_end": "2016-10-31",
+    "test_month": "2016-11-30",
+    "train_months": 118
+  },
+  {
+    "split_index": 83,
+    "train_start": "2007-01-31",
+    "train_end": "2016-11-30",
+    "test_month": "2016-12-31",
+    "train_months": 119
+  },
+  {
+    "split_index": 84,
+    "train_start": "2007-01-31",
+    "train_end": "2016-12-31",
+    "test_month": "2017-01-31",
+    "train_months": 120
+  },
+  {
+    "split_index": 85,
+    "train_start": "2007-01-31",
+    "train_end": "2017-01-31",
+    "test_month": "2017-02-28",
+    "train_months": 121
+  },
+  {
+    "split_index": 86,
+    "train_start": "2007-01-31",
+    "train_end": "2017-02-28",
+    "test_month": "2017-03-31",
+    "train_months": 122
+  },
+  {
+    "split_index": 87,
+    "train_start": "2007-01-31",
+    "train_end": "2017-03-31",
+    "test_month": "2017-04-30",
+    "train_months": 123
+  },
+  {
+    "split_index": 88,
+    "train_start": "2007-01-31",
+    "train_end": "2017-04-30",
+    "test_month": "2017-05-31",
+    "train_months": 124
+  },
+  {
+    "split_index": 89,
+    "train_start": "2007-01-31",
+    "train_end": "2017-05-31",
+    "test_month": "2017-06-30",
+    "train_months": 125
+  },
+  {
+    "split_index": 90,
+    "train_start": "2007-01-31",
+    "train_end": "2017-06-30",
+    "test_month": "2017-07-31",
+    "train_months": 126
+  },
+  {
+    "split_index": 91,
+    "train_start": "2007-01-31",
+    "train_end": "2017-07-31",
+    "test_month": "2017-08-31",
+    "train_months": 127
+  },
+  {
+    "split_index": 92,
+    "train_start": "2007-01-31",
+    "train_end": "2017-08-31",
+    "test_month": "2017-09-30",
+    "train_months": 128
+  },
+  {
+    "split_index": 93,
+    "train_start": "2007-01-31",
+    "train_end": "2017-09-30",
+    "test_month": "2017-10-31",
+    "train_months": 129
+  },
+  {
+    "split_index": 94,
+    "train_start": "2007-01-31",
+    "train_end": "2017-10-31",
+    "test_month": "2017-11-30",
+    "train_months": 130
+  },
+  {
+    "split_index": 95,
+    "train_start": "2007-01-31",
+    "train_end": "2017-11-30",
+    "test_month": "2017-12-31",
+    "train_months": 131
+  },
+  {
+    "split_index": 96,
+    "train_start": "2007-01-31",
+    "train_end": "2017-12-31",
+    "test_month": "2018-01-31",
+    "train_months": 132
+  },
+  {
+    "split_index": 97,
+    "train_start": "2007-01-31",
+    "train_end": "2018-01-31",
+    "test_month": "2018-02-28",
+    "train_months": 133
+  },
+  {
+    "split_index": 98,
+    "train_start": "2007-01-31",
+    "train_end": "2018-02-28",
+    "test_month": "2018-03-31",
+    "train_months": 134
+  },
+  {
+    "split_index": 99,
+    "train_start": "2007-01-31",
+    "train_end": "2018-03-31",
+    "test_month": "2018-04-30",
+    "train_months": 135
+  },
+  {
+    "split_index": 100,
+    "train_start": "2007-01-31",
+    "train_end": "2018-04-30",
+    "test_month": "2018-05-31",
+    "train_months": 136
+  },
+  {
+    "split_index": 101,
+    "train_start": "2007-01-31",
+    "train_end": "2018-05-31",
+    "test_month": "2018-06-30",
+    "train_months": 137
+  },
+  {
+    "split_index": 102,
+    "train_start": "2007-01-31",
+    "train_end": "2018-06-30",
+    "test_month": "2018-07-31",
+    "train_months": 138
+  },
+  {
+    "split_index": 103,
+    "train_start": "2007-01-31",
+    "train_end": "2018-07-31",
+    "test_month": "2018-08-31",
+    "train_months": 139
+  },
+  {
+    "split_index": 104,
+    "train_start": "2007-01-31",
+    "train_end": "2018-08-31",
+    "test_month": "2018-09-30",
+    "train_months": 140
+  },
+  {
+    "split_index": 105,
+    "train_start": "2007-01-31",
+    "train_end": "2018-09-30",
+    "test_month": "2018-10-31",
+    "train_months": 141
+  },
+  {
+    "split_index": 106,
+    "train_start": "2007-01-31",
+    "train_end": "2018-10-31",
+    "test_month": "2018-11-30",
+    "train_months": 142
+  },
+  {
+    "split_index": 107,
+    "train_start": "2007-01-31",
+    "train_end": "2018-11-30",
+    "test_month": "2018-12-31",
+    "train_months": 143
+  },
+  {
+    "split_index": 108,
+    "train_start": "2007-01-31",
+    "train_end": "2018-12-31",
+    "test_month": "2019-01-31",
+    "train_months": 144
+  },
+  {
+    "split_index": 109,
+    "train_start": "2007-01-31",
+    "train_end": "2019-01-31",
+    "test_month": "2019-02-28",
+    "train_months": 145
+  },
+  {
+    "split_index": 110,
+    "train_start": "2007-01-31",
+    "train_end": "2019-02-28",
+    "test_month": "2019-03-31",
+    "train_months": 146
+  },
+  {
+    "split_index": 111,
+    "train_start": "2007-01-31",
+    "train_end": "2019-03-31",
+    "test_month": "2019-04-30",
+    "train_months": 147
+  },
+  {
+    "split_index": 112,
+    "train_start": "2007-01-31",
+    "train_end": "2019-04-30",
+    "test_month": "2019-05-31",
+    "train_months": 148
+  },
+  {
+    "split_index": 113,
+    "train_start": "2007-01-31",
+    "train_end": "2019-05-31",
+    "test_month": "2019-06-30",
+    "train_months": 149
+  },
+  {
+    "split_index": 114,
+    "train_start": "2007-01-31",
+    "train_end": "2019-06-30",
+    "test_month": "2019-07-31",
+    "train_months": 150
+  },
+  {
+    "split_index": 115,
+    "train_start": "2007-01-31",
+    "train_end": "2019-07-31",
+    "test_month": "2019-08-31",
+    "train_months": 151
+  },
+  {
+    "split_index": 116,
+    "train_start": "2007-01-31",
+    "train_end": "2019-08-31",
+    "test_month": "2019-09-30",
+    "train_months": 152
+  },
+  {
+    "split_index": 117,
+    "train_start": "2007-01-31",
+    "train_end": "2019-09-30",
+    "test_month": "2019-10-31",
+    "train_months": 153
+  },
+  {
+    "split_index": 118,
+    "train_start": "2007-01-31",
+    "train_end": "2019-10-31",
+    "test_month": "2019-11-30",
+    "train_months": 154
+  },
+  {
+    "split_index": 119,
+    "train_start": "2007-01-31",
+    "train_end": "2019-11-30",
+    "test_month": "2019-12-31",
+    "train_months": 155
+  },
+  {
+    "split_index": 120,
+    "train_start": "2007-01-31",
+    "train_end": "2019-12-31",
+    "test_month": "2020-01-31",
+    "train_months": 156
+  },
+  {
+    "split_index": 121,
+    "train_start": "2007-01-31",
+    "train_end": "2020-01-31",
+    "test_month": "2020-02-29",
+    "train_months": 157
+  },
+  {
+    "split_index": 122,
+    "train_start": "2007-01-31",
+    "train_end": "2020-02-29",
+    "test_month": "2020-03-31",
+    "train_months": 158
+  },
+  {
+    "split_index": 123,
+    "train_start": "2007-01-31",
+    "train_end": "2020-03-31",
+    "test_month": "2020-04-30",
+    "train_months": 159
+  },
+  {
+    "split_index": 124,
+    "train_start": "2007-01-31",
+    "train_end": "2020-04-30",
+    "test_month": "2020-05-31",
+    "train_months": 160
+  },
+  {
+    "split_index": 125,
+    "train_start": "2007-01-31",
+    "train_end": "2020-05-31",
+    "test_month": "2020-06-30",
+    "train_months": 161
+  },
+  {
+    "split_index": 126,
+    "train_start": "2007-01-31",
+    "train_end": "2020-06-30",
+    "test_month": "2020-07-31",
+    "train_months": 162
+  },
+  {
+    "split_index": 127,
+    "train_start": "2007-01-31",
+    "train_end": "2020-07-31",
+    "test_month": "2020-08-31",
+    "train_months": 163
+  },
+  {
+    "split_index": 128,
+    "train_start": "2007-01-31",
+    "train_end": "2020-08-31",
+    "test_month": "2020-09-30",
+    "train_months": 164
+  },
+  {
+    "split_index": 129,
+    "train_start": "2007-01-31",
+    "train_end": "2020-09-30",
+    "test_month": "2020-10-31",
+    "train_months": 165
+  },
+  {
+    "split_index": 130,
+    "train_start": "2007-01-31",
+    "train_end": "2020-10-31",
+    "test_month": "2020-11-30",
+    "train_months": 166
+  },
+  {
+    "split_index": 131,
+    "train_start": "2007-01-31",
+    "train_end": "2020-11-30",
+    "test_month": "2020-12-31",
+    "train_months": 167
+  },
+  {
+    "split_index": 132,
+    "train_start": "2007-01-31",
+    "train_end": "2020-12-31",
+    "test_month": "2021-01-31",
+    "train_months": 168
+  },
+  {
+    "split_index": 133,
+    "train_start": "2007-01-31",
+    "train_end": "2021-01-31",
+    "test_month": "2021-02-28",
+    "train_months": 169
+  },
+  {
+    "split_index": 134,
+    "train_start": "2007-01-31",
+    "train_end": "2021-02-28",
+    "test_month": "2021-03-31",
+    "train_months": 170
+  },
+  {
+    "split_index": 135,
+    "train_start": "2007-01-31",
+    "train_end": "2021-03-31",
+    "test_month": "2021-04-30",
+    "train_months": 171
+  },
+  {
+    "split_index": 136,
+    "train_start": "2007-01-31",
+    "train_end": "2021-04-30",
+    "test_month": "2021-05-31",
+    "train_months": 172
+  },
+  {
+    "split_index": 137,
+    "train_start": "2007-01-31",
+    "train_end": "2021-05-31",
+    "test_month": "2021-06-30",
+    "train_months": 173
+  },
+  {
+    "split_index": 138,
+    "train_start": "2007-01-31",
+    "train_end": "2021-06-30",
+    "test_month": "2021-07-31",
+    "train_months": 174
+  },
+  {
+    "split_index": 139,
+    "train_start": "2007-01-31",
+    "train_end": "2021-07-31",
+    "test_month": "2021-08-31",
+    "train_months": 175
+  },
+  {
+    "split_index": 140,
+    "train_start": "2007-01-31",
+    "train_end": "2021-08-31",
+    "test_month": "2021-09-30",
+    "train_months": 176
+  },
+  {
+    "split_index": 141,
+    "train_start": "2007-01-31",
+    "train_end": "2021-09-30",
+    "test_month": "2021-10-31",
+    "train_months": 177
+  },
+  {
+    "split_index": 142,
+    "train_start": "2007-01-31",
+    "train_end": "2021-10-31",
+    "test_month": "2021-11-30",
+    "train_months": 178
+  },
+  {
+    "split_index": 143,
+    "train_start": "2007-01-31",
+    "train_end": "2021-11-30",
+    "test_month": "2021-12-31",
+    "train_months": 179
+  },
+  {
+    "split_index": 144,
+    "train_start": "2007-01-31",
+    "train_end": "2021-12-31",
+    "test_month": "2022-01-31",
+    "train_months": 180
+  },
+  {
+    "split_index": 145,
+    "train_start": "2007-01-31",
+    "train_end": "2022-01-31",
+    "test_month": "2022-02-28",
+    "train_months": 181
+  },
+  {
+    "split_index": 146,
+    "train_start": "2007-01-31",
+    "train_end": "2022-02-28",
+    "test_month": "2022-03-31",
+    "train_months": 182
+  },
+  {
+    "split_index": 147,
+    "train_start": "2007-01-31",
+    "train_end": "2022-03-31",
+    "test_month": "2022-04-30",
+    "train_months": 183
+  },
+  {
+    "split_index": 148,
+    "train_start": "2007-01-31",
+    "train_end": "2022-04-30",
+    "test_month": "2022-05-31",
+    "train_months": 184
+  },
+  {
+    "split_index": 149,
+    "train_start": "2007-01-31",
+    "train_end": "2022-05-31",
+    "test_month": "2022-06-30",
+    "train_months": 185
+  },
+  {
+    "split_index": 150,
+    "train_start": "2007-01-31",
+    "train_end": "2022-06-30",
+    "test_month": "2022-07-31",
+    "train_months": 186
+  },
+  {
+    "split_index": 151,
+    "train_start": "2007-01-31",
+    "train_end": "2022-07-31",
+    "test_month": "2022-08-31",
+    "train_months": 187
+  },
+  {
+    "split_index": 152,
+    "train_start": "2007-01-31",
+    "train_end": "2022-08-31",
+    "test_month": "2022-09-30",
+    "train_months": 188
+  },
+  {
+    "split_index": 153,
+    "train_start": "2007-01-31",
+    "train_end": "2022-09-30",
+    "test_month": "2022-10-31",
+    "train_months": 189
+  },
+  {
+    "split_index": 154,
+    "train_start": "2007-01-31",
+    "train_end": "2022-10-31",
+    "test_month": "2022-11-30",
+    "train_months": 190
+  },
+  {
+    "split_index": 155,
+    "train_start": "2007-01-31",
+    "train_end": "2022-11-30",
+    "test_month": "2022-12-31",
+    "train_months": 191
+  },
+  {
+    "split_index": 156,
+    "train_start": "2007-01-31",
+    "train_end": "2022-12-31",
+    "test_month": "2023-01-31",
+    "train_months": 192
+  },
+  {
+    "split_index": 157,
+    "train_start": "2007-01-31",
+    "train_end": "2023-01-31",
+    "test_month": "2023-02-28",
+    "train_months": 193
+  },
+  {
+    "split_index": 158,
+    "train_start": "2007-01-31",
+    "train_end": "2023-02-28",
+    "test_month": "2023-03-31",
+    "train_months": 194
+  },
+  {
+    "split_index": 159,
+    "train_start": "2007-01-31",
+    "train_end": "2023-03-31",
+    "test_month": "2023-04-30",
+    "train_months": 195
+  },
+  {
+    "split_index": 160,
+    "train_start": "2007-01-31",
+    "train_end": "2023-04-30",
+    "test_month": "2023-05-31",
+    "train_months": 196
+  },
+  {
+    "split_index": 161,
+    "train_start": "2007-01-31",
+    "train_end": "2023-05-31",
+    "test_month": "2023-06-30",
+    "train_months": 197
+  },
+  {
+    "split_index": 162,
+    "train_start": "2007-01-31",
+    "train_end": "2023-06-30",
+    "test_month": "2023-07-31",
+    "train_months": 198
+  },
+  {
+    "split_index": 163,
+    "train_start": "2007-01-31",
+    "train_end": "2023-07-31",
+    "test_month": "2023-08-31",
+    "train_months": 199
+  },
+  {
+    "split_index": 164,
+    "train_start": "2007-01-31",
+    "train_end": "2023-08-31",
+    "test_month": "2023-09-30",
+    "train_months": 200
+  },
+  {
+    "split_index": 165,
+    "train_start": "2007-01-31",
+    "train_end": "2023-09-30",
+    "test_month": "2023-10-31",
+    "train_months": 201
+  },
+  {
+    "split_index": 166,
+    "train_start": "2007-01-31",
+    "train_end": "2023-10-31",
+    "test_month": "2023-11-30",
+    "train_months": 202
+  },
+  {
+    "split_index": 167,
+    "train_start": "2007-01-31",
+    "train_end": "2023-11-30",
+    "test_month": "2023-12-31",
+    "train_months": 203
+  },
+  {
+    "split_index": 168,
+    "train_start": "2007-01-31",
+    "train_end": "2023-12-31",
+    "test_month": "2024-01-31",
+    "train_months": 204
+  },
+  {
+    "split_index": 169,
+    "train_start": "2007-01-31",
+    "train_end": "2024-01-31",
+    "test_month": "2024-02-29",
+    "train_months": 205
+  },
+  {
+    "split_index": 170,
+    "train_start": "2007-01-31",
+    "train_end": "2024-02-29",
+    "test_month": "2024-03-31",
+    "train_months": 206
+  },
+  {
+    "split_index": 171,
+    "train_start": "2007-01-31",
+    "train_end": "2024-03-31",
+    "test_month": "2024-04-30",
+    "train_months": 207
+  },
+  {
+    "split_index": 172,
+    "train_start": "2007-01-31",
+    "train_end": "2024-04-30",
+    "test_month": "2024-05-31",
+    "train_months": 208
+  },
+  {
+    "split_index": 173,
+    "train_start": "2007-01-31",
+    "train_end": "2024-05-31",
+    "test_month": "2024-06-30",
+    "train_months": 209
+  },
+  {
+    "split_index": 174,
+    "train_start": "2007-01-31",
+    "train_end": "2024-06-30",
+    "test_month": "2024-07-31",
+    "train_months": 210
+  },
+  {
+    "split_index": 175,
+    "train_start": "2007-01-31",
+    "train_end": "2024-07-31",
+    "test_month": "2024-08-31",
+    "train_months": 211
+  },
+  {
+    "split_index": 176,
+    "train_start": "2007-01-31",
+    "train_end": "2024-08-31",
+    "test_month": "2024-09-30",
+    "train_months": 212
+  },
+  {
+    "split_index": 177,
+    "train_start": "2007-01-31",
+    "train_end": "2024-09-30",
+    "test_month": "2024-10-31",
+    "train_months": 213
+  },
+  {
+    "split_index": 178,
+    "train_start": "2007-01-31",
+    "train_end": "2024-10-31",
+    "test_month": "2024-11-30",
+    "train_months": 214
+  },
+  {
+    "split_index": 179,
+    "train_start": "2007-01-31",
+    "train_end": "2024-11-30",
+    "test_month": "2024-12-31",
+    "train_months": 215
+  },
+  {
+    "split_index": 180,
+    "train_start": "2007-01-31",
+    "train_end": "2024-12-31",
+    "test_month": "2025-01-31",
+    "train_months": 216
+  },
+  {
+    "split_index": 181,
+    "train_start": "2007-01-31",
+    "train_end": "2025-01-31",
+    "test_month": "2025-02-28",
+    "train_months": 217
+  },
+  {
+    "split_index": 182,
+    "train_start": "2007-01-31",
+    "train_end": "2025-02-28",
+    "test_month": "2025-03-31",
+    "train_months": 218
+  },
+  {
+    "split_index": 183,
+    "train_start": "2007-01-31",
+    "train_end": "2025-03-31",
+    "test_month": "2025-04-30",
+    "train_months": 219
+  },
+  {
+    "split_index": 184,
+    "train_start": "2007-01-31",
+    "train_end": "2025-04-30",
+    "test_month": "2025-05-31",
+    "train_months": 220
+  },
+  {
+    "split_index": 185,
+    "train_start": "2007-01-31",
+    "train_end": "2025-05-31",
+    "test_month": "2025-06-30",
+    "train_months": 221
+  },
+  {
+    "split_index": 186,
+    "train_start": "2007-01-31",
+    "train_end": "2025-06-30",
+    "test_month": "2025-07-31",
+    "train_months": 222
+  },
+  {
+    "split_index": 187,
+    "train_start": "2007-01-31",
+    "train_end": "2025-07-31",
+    "test_month": "2025-08-31",
+    "train_months": 223
+  },
+  {
+    "split_index": 188,
+    "train_start": "2007-01-31",
+    "train_end": "2025-08-31",
+    "test_month": "2025-09-30",
+    "train_months": 224
+  },
+  {
+    "split_index": 189,
+    "train_start": "2007-01-31",
+    "train_end": "2025-09-30",
+    "test_month": "2025-10-31",
+    "train_months": 225
+  },
+  {
+    "split_index": 190,
+    "train_start": "2007-01-31",
+    "train_end": "2025-10-31",
+    "test_month": "2025-11-30",
+    "train_months": 226
+  },
+  {
+    "split_index": 191,
+    "train_start": "2007-01-31",
+    "train_end": "2025-11-30",
+    "test_month": "2025-12-31",
+    "train_months": 227
+  },
+  {
+    "split_index": 192,
+    "train_start": "2007-01-31",
+    "train_end": "2025-12-31",
+    "test_month": "2026-01-31",
+    "train_months": 228
+  },
+  {
+    "split_index": 193,
+    "train_start": "2007-01-31",
+    "train_end": "2026-01-31",
+    "test_month": "2026-02-28",
+    "train_months": 229
+  }
+]
